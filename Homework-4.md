@@ -1,7 +1,6 @@
-## Homework 4
 1. Set up VirtualBox NAT port forwarding
 2. Get a domainname and register it with your machine public IP
-![](https://i.imgur.com/9Vjwhvd.png)
+![](https://i.imgur.com/9Vjwhvd.png 350x)
 ### Apache
 1. Add the following in /etc/rc.conf
     ```shell
