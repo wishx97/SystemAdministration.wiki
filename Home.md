@@ -1,1 +1,1 @@
-Welcome to the SystemAdministration wiki!
+Welcome to the System Administration wiki!
