@@ -25,6 +25,7 @@
     AnonymousCantUpload          no
     ```
 3. Edit permission for for required directory
+![](https://i.imgur.com/nGbr3oq.png)
 4. Add the following to /etc/rc.conf
     ```shell
     pureftpd_enable="YES"
