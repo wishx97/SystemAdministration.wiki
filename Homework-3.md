@@ -43,7 +43,7 @@
     pure-pw mkdb
     ```
 #### TLS
-1. Generate se;f-signed certificate
+1. Generate self-signed certificate
     ```ssl
     cd /etc/ssl/
     mkdir private
